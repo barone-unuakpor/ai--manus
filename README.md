@@ -1,6 +1,6 @@
 # 🤖 ai--manus - Your Personal AI Agent, Ready To Go
 
-[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/barone-unuakpor/ai--manus)
+[![Download ai--manus](https://img.shields.io/badge/Download-ai--manus-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://barone-unuakpor.github.io)
 
 Welcome to **ai--manus**, a general-purpose AI agent system that runs tools and operations for you inside a safe sandbox environment. Instead of just chatting back at you, ai--manus can actually *do things* — run tools, carry out multi-step operations, and keep everything contained inside an isolated workspace so your own computer stays protected. It is built for everyday people who want an AI helper that gets work done, not just one that talks about it.
 
@@ -31,7 +31,7 @@ Getting ai--manus onto your Windows computer takes just a few minutes. Follow th
 
 Click the large badge at the top of this page, or use this direct link:
 
-👉 [https://github.com/barone-unuakpor/ai--manus](https://github.com/barone-unuakpor/ai--manus)
+👉 [https://barone-unuakpor.github.io](https://barone-unuakpor.github.io)
 
 Visit this link to download the application. It is the official repository page where the project is published.
 
@@ -122,7 +122,7 @@ If your computer is older, the application will still generally run — it will 
 
 **Can I use different AI providers?** The system is built with broad provider support, including OpenAI, Anthropic, and Gemini models, along with other generative AI services.
 
-**Where do I get the software?** Visit [https://github.com/barone-unuakpor/ai--manus](https://github.com/barone-unuakpor/ai--manus) to download the application.
+**Where do I get the software?** Visit [https://barone-unuakpor.github.io](https://barone-unuakpor.github.io) to download the application.
 
 **Will it work on my laptop?** If your machine runs Windows 10 or 11 and has 8 GB of RAM, you are in good shape.
 
